@@ -80,7 +80,7 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
 
-    document.querySelectorAll('table').forEach(function(table) {
+    document.querySelectorAll('table:not(.no-bootstrap-table)').forEach(function(table) {
       table.classList.add('table', 'table-striped', 'table-hover');
     });
 
