@@ -133,6 +133,22 @@ supports the following options:
 
     See the guide on [localizing your theme] for more information.
 
+### Table styles
+
+The theme adds the Bootstrap classes `table`, `table-striped`, and `table-hover`
+to tables when the page loads. To skip these additions for an individual
+table, put `no-bootstrap-table` on the HTML `<table>` element. You can use it in
+an HTML table in a Markdown page or in a theme template override.
+
+```html
+<table class="no-bootstrap-table">
+  <tr><td>Custom table content</td></tr>
+</table>
+```
+
+Any classes already on the table are preserved, including Bootstrap classes
+you add yourself.
+
 ## readthedocs
 
 A clone of the default theme used by the [Read the Docs] service, which offers the same restricted feature set as its parent theme. Like its parent theme, only two levels of navigation are supported.  
