@@ -116,6 +116,9 @@ path = "properdocs.yml"
 [tool.hatch.envs.integration]
 detached = false
 template = "test"
+dependencies = [
+    "pymdown-extensions < 12.2; python_version < '3.11'",
+]
 [tool.hatch.envs.integration.scripts]
 test = "python -m properdocs.tests.integration"
 [[tool.hatch.envs.integration.matrix]]
